@@ -3,8 +3,8 @@
  "short_name": "Stashify",
  "start_url": "/",
  "display": "browser",
- "background_color": "#F6F3EC",
- "theme_color": "#0A1530",
+ "background_color": "#EEF7FF",
+ "theme_color": "#EEF7FF",
  "icons": [
   {
    "src": "/icon-192.png",
